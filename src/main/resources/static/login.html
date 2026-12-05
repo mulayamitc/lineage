@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:400px;
+    margin:100px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+}
+
+input[type=text],
+input[type=password]{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:15px;
+}
+
+button{
+    width:100%;
+    background:green;
+    color:white;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
+
+.link{
+    text-align:center;
+    margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>User Login</h2>
+
+<form action="/api/login" method="post">
+
+<label>Username</label>
+<input type="text" name="username">
+
+<label>Password</label>
+<input type="password" name="password">
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+<div class="link">
+New User?
+<a href="/register.html">Register Here</a>
+</div>
+
+</div>
+
+</body>
+</html>

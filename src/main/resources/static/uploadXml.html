@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Upload XML</title>
+</head>
+<body>
+
+<h2>Upload Employee XML</h2>
+
+<form method="post" action="/uploadXml" enctype="multipart/form-data">
+
+    ID :
+    <input type="number"
+           name="id">
+
+    <br><br>
+
+    Name :
+    <input type="text"
+           name="name">
+
+    <br><br>
+
+    Address :
+    <input type="text"
+           name="address">
+
+    <br><br>
+
+    Designation :
+    <input type="text" name="designation">
+
+    <br><br>
+
+    XML File :
+    <input type="file" name="xmlFile" accept=".xml">
+
+    <br><br>
+
+    <button type="submit">Upload</button>
+
+</form>
+
+</body>
+</html>
