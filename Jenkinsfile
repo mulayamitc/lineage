@@ -6,7 +6,9 @@ pipeline {
         IMAGE_NAME = "mulayamitc/lineage-loginapp"
         IMAGE_TAG = "${BUILD_NUMBER}"
     }
-
+    tools {
+      maven 'Maven3'
+    }
     stages {
 
         stage('Checkout') {
@@ -21,7 +23,11 @@ pipeline {
                 bat 'mvn clean package'
             }
         }
-
+      stage('Check Maven') {
+        steps {
+           bat 'mvn -version'
+              }
+          }
         stage('Docker Build') {
             steps {
                 bat "docker build -t %IMAGE_NAME%:%IMAGE_TAG% ."
